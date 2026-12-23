@@ -1,0 +1,37 @@
+WEBVTT
+
+1
+00:00:00.033 --> 00:00:06.067
+Partition pruning and clustering both reduce data scanned and cost, but they work at different levels.
+
+2
+00:00:06.733 --> 00:00:08.733
+Imagine one orders table.
+
+3
+00:00:08.733 --> 00:00:13.733
+It is partitioned by order_date, then each date is clustered by customer_id.
+
+4
+00:00:14.033 --> 00:00:16.233
+A query asks for March 3.
+
+5
+00:00:16.233 --> 00:00:23.133
+Because order_date is filtered, partition pruning skips every other date partition before reading their rows.
+
+6
+00:00:23.467 --> 00:00:28.700
+Within the March 3 partition, the query also asks for customer 42.
+
+7
+00:00:28.700 --> 00:00:35.433
+Clustering keeps similar customer IDs in nearby blocks, so BigQuery can skip blocks for other customers.
+
+8
+00:00:35.733 --> 00:00:42.767
+Therefore, partitioning chooses the large date section first; clustering narrows the scan within it.
+
+9
+00:00:42.767 --> 00:00:47.567
+Together, they help when queries commonly filter by date and customer.

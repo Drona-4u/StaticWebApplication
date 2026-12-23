@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.229 --> 00:00:06.222
+Inheritance వల్ల కొత్త Python class, ఇప్పటికే ఉన్న class behavior ని reuse చేసుకోగలదు.
+
+2
+00:00:06.452 --> 00:00:10.933
+ఆ existing class parent అవుతుంది; కొత్త class దాని child అవుతుంది.
+
+3
+00:00:11.463 --> 00:00:16.567
+ఇక్కడ Animal, speak method ని define చేసి “sound” ని return చేస్తుంది.
+
+4
+00:00:16.806 --> 00:00:24.922
+కాబట్టి Dog, Animal నుంచి inherit అవుతుంది; అందువల్ల Dog object ఆ method ని use చేయగలదు.
+
+5
+00:00:25.463 --> 00:00:28.611
+ఇప్పుడు Dog, wag method ని add చేస్తుంది;
+
+6
+00:00:28.821 --> 00:00:33.056
+అదే సమయంలో inherited speak method ని కూడా అలాగే ఉంచుతుంది.
+
+7
+00:00:33.275 --> 00:00:39.278
+one Dog ని create చేస్తే, Animal code ని copy చేయకుండానే మనకు two behaviors వస్తాయి.
+
+8
+00:00:39.820 --> 00:00:42.978
+Dog తనకంటూ speak method ని define చేస్తే,
+
+9
+00:00:43.197 --> 00:00:46.533
+ఆ version inherited method స్థానంలోకి వస్తుంది.
+
+10
+00:00:46.763 --> 00:00:50.711
+ఇది Dog objects కి వర్తిస్తుంది; parent మాత్రం మారదు.
+
+11
+00:00:50.951 --> 00:00:56.222
+ఇతర child classes కూడా parent లోని original behavior ని ఇంకా use చేయగలవు.

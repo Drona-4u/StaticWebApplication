@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="755 96 845 768" shape-rendering="geometricPrecision">
+  <defs>
+    <filter id="glow" x="-8%" y="-8%" width="116%" height="116%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="b"/>
+      <feColorMatrix in="b" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .5 0"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#glow)" fill="none" stroke="#e8eef9" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+
+    <circle cx="920" cy="600" r="66" fill="rgba(232,238,249,.05)"/>
+    <path d="M800 820c0-92 54-150 120-150s120 58 120 150"/>
+    <path stroke="#7db4ff" d="M893 600h.1M947 600h.1M898 628c14 10 30 10 44 0"/>
+    <circle cx="1010" cy="505" r="9" stroke="rgba(232,238,249,.35)"/><circle cx="1046" cy="462" r="14" stroke="rgba(232,238,249,.35)"/><circle cx="1092" cy="410" r="19" stroke="rgba(232,238,249,.35)"/>
+    <path fill="rgba(125,180,255,.08)" d="M1110 380c-38 2-58-40-28-64-12-42 34-72 70-54 18-42 92-44 110 0 44-18 92 12 80 54 38 18 26 74-18 74z"/>
+    <path stroke="#7db4ff" d="M1196 278c0-20 15-32 32-32s32 12 32 30c0 26-32 26-32 50"/><path stroke="#7db4ff" d="M1228 352h.1"/>
+    <path stroke="#4cc2ff" d="M1352 248l14-14M1374 282h20M1350 316l14 14"/>
+    <path stroke="#7db4ff" d="M1360 400c70 10 110 60 104 130"/><path transform="translate(1464 532) rotate(95)" stroke="#7db4ff" d="M-18-12L0 0l-18 12"/>
+    <g transform="rotate(-7 1300 660)">
+      <rect x="1110" y="560" width="400" height="210" rx="10" fill="rgba(125,180,255,.08)"/>
+      <path stroke="rgba(232,238,249,.35)" d="M1132 578h16M1172 578h16M1212 578h16M1252 578h16M1292 578h16M1332 578h16M1372 578h16M1412 578h16M1452 578h16M1132 752h16M1172 752h16M1212 752h16M1252 752h16M1292 752h16M1332 752h16M1372 752h16M1412 752h16M1452 752h16"/>
+      <rect x="1130" y="598" width="170" height="134" rx="6" fill="rgba(10,20,40,.55)"/><rect x="1320" y="598" width="170" height="134" rx="6" fill="rgba(10,20,40,.55)"/>
+      <path stroke="#4cc2ff" d="M1196 640v52l42-26z"/>
+      <path stroke="#7db4ff" d="M1345 712v-30M1375 712v-52M1405 712v-38M1435 712v-66M1462 712v-22"/><path stroke="rgba(232,238,249,.35)" d="M1336 716h146"/>
+    </g>
+    <path transform="translate(1520 150) scale(1.2)" fill="#4cc2ff" stroke="#4cc2ff" stroke-width="2" d="M0-22c2 12 6 18 20 22-14 4-18 10-20 22-2-12-6-18-20-22 14-4 18-10 20-22z"/><path transform="translate(860 330) scale(0.8)" fill="#4cc2ff" stroke="#4cc2ff" stroke-width="2" d="M0-22c2 12 6 18 20 22-14 4-18 10-20 22-2-12-6-18-20-22 14-4 18-10 20-22z"/><path transform="translate(1540 820) scale(0.7)" fill="#7db4ff" stroke="#7db4ff" stroke-width="2" d="M0-22c2 12 6 18 20 22-14 4-18 10-20 22-2-12-6-18-20-22 14-4 18-10 20-22z"/>
+
+  </g>
+</svg>

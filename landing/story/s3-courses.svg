@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="712 62 906 824" shape-rendering="geometricPrecision">
+  <defs>
+    <filter id="glow" x="-8%" y="-8%" width="116%" height="116%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="b"/>
+      <feColorMatrix in="b" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .5 0"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#glow)" fill="none" stroke="#e8eef9" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+
+    <rect x="1000" y="250" width="380" height="250" rx="16" stroke="rgba(232,238,249,.35)" transform="rotate(-8 1190 375)"/>
+    <rect x="1030" y="270" width="380" height="250" rx="16" stroke="rgba(232,238,249,.35)" transform="rotate(-3 1220 395)"/>
+    <rect x="1060" y="290" width="380" height="270" rx="16" fill="rgba(10,20,40,.55)"/>
+    <path stroke="#7db4ff" d="M1090 336l10 10 18-22M1090 386l10 10 18-22M1090 436l10 10 18-22"/>
+    <path d="M1140 340h180M1140 390h150M1140 440h200"/>
+    <rect x="1088" y="476" width="20" height="20" rx="4"/><path d="M1140 488h120"/>
+    <path stroke="rgba(232,238,249,.35)" d="M1090 530h320"/><path stroke="#4cc2ff" stroke-width="8" d="M1090 530h190"/>
+    <path fill="rgba(125,180,255,.08)" d="M880 560c-40-26-90-32-140-26v190c50-6 100 0 140 26 40-26 90-32 140-26V534c-50-6-100 0-140 26zM880 560v190"/>
+    <path stroke="#7db4ff" d="M770 590h70M770 630h70M920 590h70M920 630h56"/>
+    <path d="M1380 170l90-36 90 36-90 36z"/><path d="M1410 182v44c30 22 90 22 120 0v-44"/><path stroke="#4cc2ff" d="M1560 170v54"/>
+    <path stroke="rgba(232,238,249,.35)" stroke-dasharray="4 16" d="M1080 800c90-40 180-40 270-10s160 20 220-30"/>
+    <circle cx="1080" cy="800" r="14" stroke="#7db4ff"/><circle cx="1230" cy="780" r="14" stroke="#7db4ff"/><circle cx="1380" cy="795" r="14" stroke="#7db4ff"/>
+    <path stroke="#4cc2ff" d="M1540 760v-90l50 22-50 22"/>
+    <path transform="translate(1480 400) scale(0.9)" fill="#4cc2ff" stroke="#4cc2ff" stroke-width="2" d="M0-22c2 12 6 18 20 22-14 4-18 10-20 22-2-12-6-18-20-22 14-4 18-10 20-22z"/><path transform="translate(940 300) scale(0.8)" fill="#7db4ff" stroke="#7db4ff" stroke-width="2" d="M0-22c2 12 6 18 20 22-14 4-18 10-20 22-2-12-6-18-20-22 14-4 18-10 20-22z"/><path transform="translate(1300 650) scale(0.6)" fill="#4cc2ff" stroke="#4cc2ff" stroke-width="2" d="M0-22c2 12 6 18 20 22-14 4-18 10-20 22-2-12-6-18-20-22 14-4 18-10 20-22z"/>
+
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+WEBVTT
+
+1
+00:00:00.233 --> 00:00:09.433
+BigQuery లో, daily date partitions గా విడిపోయిన orders table ని imagine చేయండి; ప్రతి రోజులో customer ID ప్రకారం clustering ఉంటుంది.
+
+2
+00:00:09.667 --> 00:00:15.033
+ఈ రెండు techniques కూడా scan చేసే data ని తగ్గిస్తాయి, కానీ వేర్వేరు levels లో.
+
+3
+00:00:15.567 --> 00:00:20.300
+May third నుంచి May fourth వరకు ఉన్న orders కోసం filter పెట్టండి.
+
+4
+00:00:20.567 --> 00:00:27.600
+Partition pruning మిగతా dates ని skip చేస్తుంది; కాబట్టి ఆ two daily partitions మాత్రమే మిగులుతాయి.
+
+5
+00:00:28.133 --> 00:00:31.367
+ఇప్పుడు customer seven కోసం ఒక filter add చేయండి.
+
+6
+00:00:31.600 --> 00:00:40.067
+Clustering దగ్గర దగ్గర customer IDs ని blocks గా group చేస్తుంది; అందుకే ఆ రోజుల్లో సంబంధం లేని blocks ని skip చేయొచ్చు.
+
+7
+00:00:40.633 --> 00:00:48.933
+కాబట్టి partition pruning scan చేయాల్సిన days ని ఎంచుకుంటుంది; clustering ఆ days లో scan అయ్యే blocks ని పరిమితం చేస్తుంది.
+
+8
+00:00:49.167 --> 00:00:55.233
+మీ queries date, customer ఆధారంగా filter పెట్టినప్పుడు, ఈ రెండింటినీ కలిపి వాడండి.

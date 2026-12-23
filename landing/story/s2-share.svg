@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="768 90 834 758" shape-rendering="geometricPrecision">
+  <defs>
+    <filter id="glow" x="-8%" y="-8%" width="116%" height="116%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="b"/>
+      <feColorMatrix in="b" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .5 0"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#glow)" fill="none" stroke="#e8eef9" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+
+    <rect x="1080" y="250" width="180" height="340" rx="28" fill="rgba(125,180,255,.08)"/>
+    <path stroke="rgba(232,238,249,.35)" d="M1150 274h40"/>
+    <rect x="1100" y="300" width="140" height="190" rx="10" fill="rgba(10,20,40,.55)"/>
+    <path stroke="#4cc2ff" d="M1152 360v70l52-35z"/>
+    <path stroke="rgba(232,238,249,.35)" d="M1110 520h120"/><path stroke="#7db4ff" stroke-width="7" d="M1110 520h70"/>
+    <circle cx="1170" cy="560" r="10" stroke="rgba(232,238,249,.35)"/>
+    <path stroke="#4cc2ff" stroke-dasharray="6 14" d="M1080 330C1000 300 950 260 900 230"/>
+    <path stroke="#4cc2ff" stroke-dasharray="6 14" d="M1260 330c80-30 140-70 190-110"/>
+    <path stroke="#4cc2ff" stroke-dasharray="6 14" d="M1260 500c70 30 120 70 160 120"/>
+    <path stroke="#4cc2ff" stroke-dasharray="6 14" d="M1080 500c-70 40-110 90-130 150"/>
+    <circle cx="860" cy="200" r="38"/><path d="M800 300c0-38 26-62 60-62s60 24 60 62"/>
+    <path stroke="#7db4ff" d="M842 296l14 14 24-28"/>
+    <rect x="1410" y="130" width="140" height="92" rx="8" fill="rgba(125,180,255,.08)"/><path d="M1390 238h180l-14 18h-152z"/><path stroke="#7db4ff" d="M1466 160v34l28-17z"/>
+    <circle cx="1460" cy="650" r="34"/><path d="M1406 742c0-34 24-56 54-56s54 22 54 56"/><path stroke="#7db4ff" d="M1444 744l12 12 22-26"/>
+    <rect x="890" y="660" width="120" height="160" rx="14" fill="rgba(125,180,255,.08)"/><path stroke="#7db4ff" d="M930 715v42l34-21z"/>
+    <circle cx="1328" cy="400" r="22" stroke="#7db4ff"/><circle cx="1366" cy="372" r="22" stroke="#7db4ff"/><path stroke="#7db4ff" d="M1342 390l10-8"/>
+    <path transform="translate(1000 140) scale(1)" fill="#4cc2ff" stroke="#4cc2ff" stroke-width="2" d="M0-22c2 12 6 18 20 22-14 4-18 10-20 22-2-12-6-18-20-22 14-4 18-10 20-22z"/><path transform="translate(1540 470) scale(0.8)" fill="#4cc2ff" stroke="#4cc2ff" stroke-width="2" d="M0-22c2 12 6 18 20 22-14 4-18 10-20 22-2-12-6-18-20-22 14-4 18-10 20-22z"/><path transform="translate(1260 790) scale(0.7)" fill="#7db4ff" stroke="#7db4ff" stroke-width="2" d="M0-22c2 12 6 18 20 22-14 4-18 10-20 22-2-12-6-18-20-22 14-4 18-10 20-22z"/>
+
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="768 90 834 758" shape-rendering="geometricPrecision">
+  <defs>
+    <filter id="glow" x="-8%" y="-8%" width="116%" height="116%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="b"/>
+      <feColorMatrix in="b" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .5 0"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#glow)" fill="none" stroke="#e8eef9" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+
+    <path fill="rgba(125,180,255,.08)" d="M856 250h248a26 26 0 0 1 26 26v78a26 26 0 0 1-26 26H936l-34 40v-40h-46a26 26 0 0 1-26-26v-78a26 26 0 0 1 26-26z"/>
+    <text x="993" y="326" text-anchor="middle" fill="#e8eef9" stroke="none" font-family="Poppins, 'Segoe UI', sans-serif" font-size="34" font-weight="700">What is a JOIN?</text>
+
+    <path stroke="#4cc2ff" stroke-dasharray="6 14" d="M1140 300C1240 290 1310 330 1334 408"/>
+    <path stroke="#4cc2ff" d="M1316 392l18 20 16-22"/>
+
+    <path stroke="#7db4ff" fill="rgba(125,180,255,.1)" d="M1286 420h258a26 26 0 0 1 26 26v78a26 26 0 0 1-26 26h-24v40l-40-40h-194a26 26 0 0 1-26-26v-78a26 26 0 0 1 26-26z"/>
+    <text x="1415" y="496" text-anchor="middle" fill="#e8eef9" stroke="none" font-family="'Noto Sans Telugu', 'Nirmala UI', 'Gautami', sans-serif" font-size="32" font-weight="700">JOIN అంటే ఏమిటి?</text>
+
+    <path stroke="#7db4ff" fill="rgba(125,180,255,.1)" d="M866 436h230a26 26 0 0 1 26 26v78a26 26 0 0 1-26 26H966l-34 40v-40h-66a26 26 0 0 1-26-26v-78a26 26 0 0 1 26-26z"/>
+    <text x="981" y="512" text-anchor="middle" fill="#e8eef9" stroke="none" font-family="'Noto Sans Devanagari', 'Nirmala UI', 'Mangal', sans-serif" font-size="32" font-weight="700">JOIN क्या है?</text>
+
+    <rect x="1380" y="150" width="130" height="92" rx="10" fill="rgba(125,180,255,.08)"/>
+    <path stroke="#7db4ff" d="M1429 172v48l40-24z"/>
+    <text x="1445" y="270" text-anchor="middle" fill="rgba(232,238,249,.55)" stroke="none" font-family="'Fira Code', monospace" font-size="15" letter-spacing="2">SAME VISUALS</text>
+
+    <path d="M960 720a100 100 0 0 1 200 0"/>
+    <rect x="938" y="700" width="44" height="100" rx="14" fill="rgba(125,180,255,.08)"/>
+    <rect x="1138" y="700" width="44" height="100" rx="14" fill="rgba(125,180,255,.08)"/>
+    <path stroke="#4cc2ff" stroke-width="6" d="M1018 750v30M1038 738v54M1060 720v90M1082 738v54M1102 750v30"/>
+
+    <path transform="translate(1340 170) scale(1)" fill="#4cc2ff" stroke="#4cc2ff" stroke-width="2" d="M0-22c2 12 6 18 20 22-14 4-18 10-20 22-2-12-6-18-20-22 14-4 18-10 20-22z"/>
+    <path transform="translate(800 660) scale(0.8)" fill="#4cc2ff" stroke="#4cc2ff" stroke-width="2" d="M0-22c2 12 6 18 20 22-14 4-18 10-20 22-2-12-6-18-20-22 14-4 18-10 20-22z"/>
+    <path transform="translate(1580 690) scale(0.9)" fill="#7db4ff" stroke="#7db4ff" stroke-width="2" d="M0-22c2 12 6 18 20 22-14 4-18 10-20 22-2-12-6-18-20-22 14-4 18-10 20-22z"/>
+
+  </g>
+</svg>

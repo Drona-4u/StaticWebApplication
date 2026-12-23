@@ -1,0 +1,33 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.033
+Inheritance lets one Python class reuse another class's methods.
+
+2
+00:00:05.033 --> 00:00:09.367
+Animal has eat, returning 'eating', and speak, returning 'sound'.
+
+3
+00:00:09.700 --> 00:00:16.100
+Write class Dog(Animal): to inherit Animal, then define Dog's speak to return 'woof'.
+
+4
+00:00:16.100 --> 00:00:20.067
+Create one Dog object called dog; Animal remains unchanged.
+
+5
+00:00:20.367 --> 00:00:25.033
+Call dog.eat(); Dog does not define eat, so Python looks in Animal.
+
+6
+00:00:25.033 --> 00:00:29.633
+It finds Animal's method and returns 'eating': inherited behavior.
+
+7
+00:00:29.967 --> 00:00:34.333
+Next, call dog.speak(); Python finds Dog's speak first.
+
+8
+00:00:34.333 --> 00:00:40.867
+The result is 'woof', not 'sound': overriding replaces only the method Dog defines.

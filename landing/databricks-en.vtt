@@ -1,0 +1,37 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.867
+Start with three orders and two customers.
+
+2
+00:00:02.867 --> 00:00:09.467
+Each order carries a customer ID; the customer table lists the IDs of known customers.
+
+3
+00:00:09.467 --> 00:00:11.767
+We will match on those IDs.
+
+4
+00:00:12.067 --> 00:00:17.100
+Databricks checks each left-side order against customer IDs on the right.
+
+5
+00:00:17.100 --> 00:00:21.833
+Order one has customer seven, so a matching customer row is found.
+
+6
+00:00:22.133 --> 00:00:26.533
+Order two has customer nine, but neither customer row contains nine.
+
+7
+00:00:26.533 --> 00:00:31.667
+Order three also has customer seven, so it finds the same existing customer.
+
+8
+00:00:31.967 --> 00:00:37.867
+A left anti join keeps only left-side orders with no match, dropping the matched ones.
+
+9
+00:00:37.867 --> 00:00:42.000
+Here, order two alone remains: an order without a customer.

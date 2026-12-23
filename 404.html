@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Opening Drona4U</title>
+<script>(function () {
+  var siteBase = "/StaticWebApplication/";
+  var consoleBase = "/LearningWebApplication/";
+  var path = location.pathname.indexOf(siteBase) === 0 ? location.pathname.slice(siteBase.length) : location.pathname.slice(1);
+  location.replace(consoleBase + path + location.search + location.hash);
+})();</script>
+</head>
+<body>
+<p><a href="/LearningWebApplication/">Continue to Drona4U</a></p>
+</body>
+</html>

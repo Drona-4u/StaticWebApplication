@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.133 --> 00:00:04.967
+left anti join, Orders table ని left వైపు పెట్టుకుని మొదలవుతుంది.
+
+2
+00:00:05.133 --> 00:00:10.133
+Customers table right వైపు ఉంటుంది; customer ID నే matching key గా తీసుకుంటాం.
+
+3
+00:00:10.567 --> 00:00:15.600
+ఇక్కడ three orders ఉన్నాయి: order one hundred one customer seven కి చెందుతుంది.
+
+4
+00:00:15.733 --> 00:00:18.800
+Order one hundred two customer nine కి చెందుతుంది.
+
+5
+00:00:18.933 --> 00:00:25.900
+Order one hundred three customer four కి చెందుతుంది; Customers table లో customer seven, customer four ఉన్నాయి.
+
+6
+00:00:26.333 --> 00:00:31.367
+Databricks ప్రతి order లోని customer ID ని ఆ list తో compare చేస్తుంది.
+
+7
+00:00:31.500 --> 00:00:34.900
+Seven కి match ఉంది, four కి కూడా match ఉంది.
+
+8
+00:00:35.067 --> 00:00:38.833
+Nine కి match లేదు, ఎందుకంటే customer nine అక్కడ లేదు.
+
+9
+00:00:39.300 --> 00:00:43.567
+left anti join, match లేని orders ని మాత్రమే ఉంచుతుంది.
+
+10
+00:00:43.700 --> 00:00:50.700
+అందుకే result లో order one hundred two, customer nine తో ఉంటుంది; match అయిన orders మాత్రం బయటే ఉంటాయి.

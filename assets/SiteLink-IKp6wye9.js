@@ -1,0 +1,1 @@
+import{lt as e,st as t,t as n}from"./jsx-runtime-DgMboOdp.js";import{a as r,g as i,p as a}from"./routes-CqTDdPjj.js";var o=e(t(),1),s=n(),c=o.forwardRef(({href:e,prefetch:t,children:n,...o},c)=>r(e)?s.jsx(i,{ref:c,to:e,...o,children:n}):s.jsx(`a`,{ref:c,href:a(e),...o,children:n}));c.displayName=`SiteLink`;export{c as t};
